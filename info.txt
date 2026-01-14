@@ -1,0 +1,10 @@
+
+target php 8.4 / 8.5
+
+
+php 8.5: deprecated *_close() and *_free() functions #6322
+https://github.com/bcit-ci/CodeIgniter/issues/6322
+https://github.com/ib3ltd/CodeIgniter/commit/f2911b985a15dd76dd7c84875c04b5d5d0d46328
+
+Use Pdo\Mysql constants for PHP 8.4+
+https://github.com/ib3ltd/CodeIgniter/commit/ac3566f90ec22f95f39ca5f9e6883adcc1fb531a
